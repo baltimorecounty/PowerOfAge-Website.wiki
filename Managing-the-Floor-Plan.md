@@ -13,6 +13,7 @@ In order to see the updated results, you will need to make a small change to the
 1. Navigate to the page in Site Executive
 1. Edit the Properties of that page
 1. In the head section you will see some code that looks like this:
+
     ```html
     <script>
     $(document).ready(function() {
