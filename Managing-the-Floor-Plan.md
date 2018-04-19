@@ -5,7 +5,7 @@ Each year we need to update the [North](http://www.powerofageexpo.com/floor-plan
 1. Name the content collection `{year}-exhibitors.html` where {year} is the desired year for the expo
 1. Add the content for the desired years booth assignments
 
-Note: Be sure to "TODO, looking for the word archive here, but i dont think thats what is happening" the previous years data
+_Note_: Be sure to "TODO, looking for the word archive here, but i dont think thats what is happening" the previous years data
 
 ## Updating the Page to See the New Results
 In order to see the updated results, you will need to make a small change to the [North](http://www.powerofageexpo.com/floor-plan/north-hall.html) and [South Hall](http://www.powerofageexpo.com/floor-plan/south-hall.html) floor plan pages.
